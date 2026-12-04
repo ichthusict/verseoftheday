@@ -2,37 +2,37 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>YouVersion Tekst van de Dag (HSV)</title>
-    <link>https://www.bible.com/nl/bible/1990/MAT.24.42.HSV</link>
+    <link>https://www.bible.com/nl/bible/1990/PHP.1.21.HSV</link>
     <description>Dagelijkse bijbeltekst in de Herziene Statenvertaling</description>
     <language>nl</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:47:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:12:09 +0000</lastBuildDate>
     <atom:link href="https://ichthusict.github.io/verseoftheday/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Want het leven is voor mij Christus en het sterven is voor mij winst.</title>
+      <link>https://www.bible.com/nl/bible/1990/PHP.1.21.HSV</link>
+      <description>Filippenzen 1:21 (HSV)</description>
+      <pubDate>Fri, 04 Dec 2026 05:12:09 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04-PHP.1.21</guid>
+      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="80791" type="image/jpeg" />
+      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+    </item>
     <item>
       <title>Wees dan waakzaam, want u weet niet op welk moment uw Heere komen zal.</title>
       <link>https://www.bible.com/nl/bible/1990/MAT.24.42.HSV</link>
       <description>Mattheüs 24:42 (HSV)</description>
-      <pubDate>Thu, 03 Dec 2026 03:47:14 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 05:12:09 +0000</pubDate>
       <guid isPermaLink="false">2026-12-03-MAT.24.42</guid>
-      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="78897" type="image/jpeg" />
-      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/114750/1280x1280.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/114750/1280x1280.jpg" medium="image" />
     </item>
     <item>
       <title>De HEERE is goed, teth Hij is tot een vesting op de dag van de benauwdheid. Hij kent hen die tot Hem hun toevlucht nemen. jod</title>
       <link>https://www.bible.com/nl/bible/1990/NAM.1.7.HSV</link>
       <description>Nahum 1:7 (HSV)</description>
-      <pubDate>Wed, 02 Dec 2026 03:47:14 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 05:12:09 +0000</pubDate>
       <guid isPermaLink="false">2026-12-02-NAM.1.7</guid>
       <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/58084/1280x1280.jpg" length="0" type="image/jpeg" />
       <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/58084/1280x1280.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ik heb u in alles laten zien dat men, door zo te arbeiden, het moet opnemen voor de zwakken en de woorden van de Heere Jezus in herinnering moet houden, namelijk dat Hij gezegd heeft: Het is zaliger t</title>
-      <link>https://www.bible.com/nl/bible/1990/ACT.20.35.HSV</link>
-      <description>Handelingen 20:35 (HSV)</description>
-      <pubDate>Tue, 01 Dec 2026 03:47:14 +0000</pubDate>
-      <guid isPermaLink="false">2026-12-01-ACT.20.35</guid>
-      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/92017/1280x1280.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/92017/1280x1280.jpg" medium="image" />
     </item>
   </channel>
 </rss>
