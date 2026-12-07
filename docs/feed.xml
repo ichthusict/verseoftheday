@@ -2,37 +2,37 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>YouVersion Tekst van de Dag (HSV)</title>
-    <link>https://www.bible.com/nl/bible/1990/ISA.9.6.HSV</link>
+    <link>https://www.bible.com/nl/bible/1990/GAL.2.20.HSV</link>
     <description>Dagelijkse bijbeltekst in de Herziene Statenvertaling</description>
     <language>nl</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:26:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:15:35 +0000</lastBuildDate>
     <atom:link href="https://ichthusict.github.io/verseoftheday/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ik ben met Christus gekruisigd; en niet meer ik leef, maar Christus leeft in mij; en voor zover ik nu in het vlees leef, leef ik door het geloof in de Zoon van God, Die mij heeft liefgehad en Zichzelf</title>
+      <link>https://www.bible.com/nl/bible/1990/GAL.2.20.HSV</link>
+      <description>Galaten 2:20 (HSV)</description>
+      <pubDate>Mon, 07 Dec 2026 15:15:35 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-07-GAL.2.20</guid>
+      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="100771" type="image/jpeg" />
+      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+    </item>
     <item>
       <title>Aan de uitbreiding van deze heerschappij en aan de vrede zal geen einde komen op de troon van David en over zijn koninkrijk, om het te grondvesten en het te ondersteunen door recht en gerechtigheid, v</title>
       <link>https://www.bible.com/nl/bible/1990/ISA.9.6.HSV</link>
       <description>Jesaja 9:6 (HSV)</description>
-      <pubDate>Sun, 06 Dec 2026 13:26:45 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 15:15:35 +0000</pubDate>
       <guid isPermaLink="false">2026-12-06-ISA.9.6</guid>
-      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="98174" type="image/jpeg" />
-      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/85859/1280x1280.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/85859/1280x1280.jpg" medium="image" />
     </item>
     <item>
       <title>Geliefde, volg niet het kwade na maar het goede. Wie goeddoet, is uit God; maar wie kwaad doet, heeft God niet gezien.</title>
       <link>https://www.bible.com/nl/bible/1990/3JN.1.11.HSV</link>
       <description>3 Johannes 1:11 (HSV)</description>
-      <pubDate>Sat, 05 Dec 2026 13:26:45 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 15:15:35 +0000</pubDate>
       <guid isPermaLink="false">2026-12-05-3JN.1.11</guid>
       <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/89180/1280x1280.jpg" length="0" type="image/jpeg" />
       <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/89180/1280x1280.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Want het leven is voor mij Christus en het sterven is voor mij winst.</title>
-      <link>https://www.bible.com/nl/bible/1990/PHP.1.21.HSV</link>
-      <description>Filippenzen 1:21 (HSV)</description>
-      <pubDate>Fri, 04 Dec 2026 13:26:45 +0000</pubDate>
-      <guid isPermaLink="false">2026-12-04-PHP.1.21</guid>
-      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/109044/1280x1280.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/109044/1280x1280.jpg" medium="image" />
     </item>
   </channel>
 </rss>
