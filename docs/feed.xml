@@ -2,37 +2,37 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>YouVersion Tekst van de Dag (HSV)</title>
-    <link>https://www.bible.com/nl/bible/1990/JAS.1.17.HSV</link>
+    <link>https://www.bible.com/nl/bible/1990/PHP.2.13.HSV</link>
     <description>Dagelijkse bijbeltekst in de Herziene Statenvertaling</description>
     <language>nl</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:39:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:49:20 +0000</lastBuildDate>
     <atom:link href="https://ichthusict.github.io/verseoftheday/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>want het is God, Die in u werkt zowel het willen als het werken, naar Zijn welbehagen.</title>
+      <link>https://www.bible.com/nl/bible/1990/PHP.2.13.HSV</link>
+      <description>Filippenzen 2:13 (HSV)</description>
+      <pubDate>Fri, 11 Dec 2026 20:49:20 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-11-PHP.2.13</guid>
+      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="84505" type="image/jpeg" />
+      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+    </item>
     <item>
       <title>Elke goede gave en elk volmaakt geschenk is van boven en daalt neer van de Vader der lichten, bij Wie er geen verandering is, of schaduw van omkeer.</title>
       <link>https://www.bible.com/nl/bible/1990/JAS.1.17.HSV</link>
       <description>Jakobus 1:17 (HSV)</description>
-      <pubDate>Thu, 10 Dec 2026 19:39:22 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 20:49:20 +0000</pubDate>
       <guid isPermaLink="false">2026-12-10-JAS.1.17</guid>
-      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="100008" type="image/jpeg" />
-      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/100705/1280x1280.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/100705/1280x1280.jpg" medium="image" />
     </item>
     <item>
       <title>Hem heeft God openlijk aangewezen als middel tot verzoening, door het geloof in Zijn bloed. Dit was om Zijn rechtvaardigheid te bewijzen vanwege het voorbijgaan aan de zonden die eertijds hadden plaat</title>
       <link>https://www.bible.com/nl/bible/1990/ROM.3.25.HSV</link>
       <description>Romeinen 3:25 (HSV)</description>
-      <pubDate>Wed, 09 Dec 2026 19:39:22 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 20:49:20 +0000</pubDate>
       <guid isPermaLink="false">2026-12-09-ROM.3.25</guid>
       <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/63938/1280x1280.jpg" length="0" type="image/jpeg" />
       <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/63938/1280x1280.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Heb de HEERE lief, al Zijn gunstelingen, want de HEERE beschermt de gelovigen, maar vergeldt overvloedig wie hoogmoedig handelt.</title>
-      <link>https://www.bible.com/nl/bible/1990/PSA.31.24.HSV</link>
-      <description>Psalm 31:24 (HSV)</description>
-      <pubDate>Tue, 08 Dec 2026 19:39:22 +0000</pubDate>
-      <guid isPermaLink="false">2026-12-08-PSA.31.24</guid>
-      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/93839/1280x1280.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/93839/1280x1280.jpg" medium="image" />
     </item>
   </channel>
 </rss>
