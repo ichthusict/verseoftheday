@@ -2,37 +2,37 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>YouVersion Tekst van de Dag (HSV)</title>
-    <link>https://www.bible.com/nl/bible/1990/PHP.4.4.HSV</link>
+    <link>https://www.bible.com/nl/bible/1990/HEB.11.1.HSV</link>
     <description>Dagelijkse bijbeltekst in de Herziene Statenvertaling</description>
     <language>nl</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:57:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:31:29 +0000</lastBuildDate>
     <atom:link href="https://ichthusict.github.io/verseoftheday/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Het geloof nu is een vaste grond van de dingen die men hoopt, en een bewijs van de zaken die men niet ziet.</title>
+      <link>https://www.bible.com/nl/bible/1990/HEB.11.1.HSV</link>
+      <description>Hebreeën 11:1 (HSV)</description>
+      <pubDate>Fri, 18 Dec 2026 10:31:29 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-18-HEB.11.1</guid>
+      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="95210" type="image/jpeg" />
+      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+    </item>
     <item>
       <title>Verblijd u altijd in de Heere; ik zeg het opnieuw: Verblijd u.</title>
       <link>https://www.bible.com/nl/bible/1990/PHP.4.4.HSV</link>
       <description>Filippenzen 4:4 (HSV)</description>
-      <pubDate>Thu, 17 Dec 2026 10:57:06 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 10:31:29 +0000</pubDate>
       <guid isPermaLink="false">2026-12-17-PHP.4.4</guid>
-      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="75254" type="image/jpeg" />
-      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/114749/1280x1280.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/114749/1280x1280.jpg" medium="image" />
     </item>
     <item>
       <title>Houd sterk aan in het gebed, en wees daarin waakzaam met dankzegging.</title>
       <link>https://www.bible.com/nl/bible/1990/COL.4.2.HSV</link>
       <description>Kolossenzen 4:2 (HSV)</description>
-      <pubDate>Wed, 16 Dec 2026 10:57:06 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:31:29 +0000</pubDate>
       <guid isPermaLink="false">2026-12-16-COL.4.2</guid>
       <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/90671/1280x1280.jpg" length="0" type="image/jpeg" />
       <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/90671/1280x1280.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Laat er geen vuile taal uit uw mond komen, maar wel iets goeds, wat nuttig is tot opbouw, opdat het genade geeft aan hen die het horen.</title>
-      <link>https://www.bible.com/nl/bible/1990/EPH.4.29.HSV</link>
-      <description>Efeze 4:29 (HSV)</description>
-      <pubDate>Tue, 15 Dec 2026 10:57:06 +0000</pubDate>
-      <guid isPermaLink="false">2026-12-15-EPH.4.29</guid>
-      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/105087/1280x1280.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/105087/1280x1280.jpg" medium="image" />
     </item>
   </channel>
 </rss>
