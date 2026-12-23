@@ -2,37 +2,37 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>YouVersion Tekst van de Dag (HSV)</title>
-    <link>https://www.bible.com/nl/bible/1990/LUK.2.7.HSV</link>
+    <link>https://www.bible.com/nl/bible/1990/LUK.2.9-10.HSV</link>
     <description>Dagelijkse bijbeltekst in de Herziene Statenvertaling</description>
     <language>nl</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:32:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:27:03 +0000</lastBuildDate>
     <atom:link href="https://ichthusict.github.io/verseoftheday/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>En zie, een engel van de Heere stond bij hen en de heerlijkheid van de Heere omscheen hen en zij werden zeer bevreesd. En de engel zei tegen hen: Wees niet bevreesd, want zie, ik verkondig u grote blijdschap, die voor heel het volk wezen zal</title>
+      <link>https://www.bible.com/nl/bible/1990/LUK.2.9-10.HSV</link>
+      <description>Lukas 2:9-10 (HSV)</description>
+      <pubDate>Wed, 23 Dec 2026 11:27:03 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-23-LUK.2.9-10</guid>
+      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="118628" type="image/jpeg" />
+      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+    </item>
     <item>
       <title>en zij baarde haar eerstgeboren Zoon, wikkelde Hem in doeken en legde Hem in de kribbe, omdat er voor hen geen plaats was in de herberg.</title>
       <link>https://www.bible.com/nl/bible/1990/LUK.2.7.HSV</link>
       <description>Lukas 2:7 (HSV)</description>
-      <pubDate>Tue, 22 Dec 2026 11:32:37 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 11:27:03 +0000</pubDate>
       <guid isPermaLink="false">2026-12-22-LUK.2.7</guid>
-      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="99683" type="image/jpeg" />
-      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/115959/1280x1280.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/115959/1280x1280.jpg" medium="image" />
     </item>
     <item>
       <title>want Hij Die machtig is, heeft grote dingen aan mij gedaan en heilig is Zijn Naam.</title>
       <link>https://www.bible.com/nl/bible/1990/LUK.1.49.HSV</link>
       <description>Lukas 1:49 (HSV)</description>
-      <pubDate>Mon, 21 Dec 2026 11:32:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 11:27:03 +0000</pubDate>
       <guid isPermaLink="false">2026-12-21-LUK.1.49</guid>
       <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/100706/1280x1280.jpg" length="0" type="image/jpeg" />
       <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/100706/1280x1280.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En de engel antwoordde en zei tegen haar: De Heilige Geest zal over u komen en de kracht van de Allerhoogste zal u overschaduwen. Daarom ook zal het Heilige Dat uit u geboren zal worden, Gods Zoon gen</title>
-      <link>https://www.bible.com/nl/bible/1990/LUK.1.35.HSV</link>
-      <description>Lukas 1:35 (HSV)</description>
-      <pubDate>Sun, 20 Dec 2026 11:32:37 +0000</pubDate>
-      <guid isPermaLink="false">2026-12-20-LUK.1.35</guid>
-      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/107134/1280x1280.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/107134/1280x1280.jpg" medium="image" />
     </item>
   </channel>
 </rss>
