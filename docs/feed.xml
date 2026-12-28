@@ -2,37 +2,37 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>YouVersion Tekst van de Dag (HSV)</title>
-    <link>https://www.bible.com/nl/bible/1990/PRO.27.17.HSV</link>
+    <link>https://www.bible.com/nl/bible/1990/1TH.5.11.HSV</link>
     <description>Dagelijkse bijbeltekst in de Herziene Statenvertaling</description>
     <language>nl</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:08:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:02:16 +0000</lastBuildDate>
     <atom:link href="https://ichthusict.github.io/verseoftheday/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bemoedig elkaar daarom, en bouw de één de ander op, zoals u trouwens al doet.</title>
+      <link>https://www.bible.com/nl/bible/1990/1TH.5.11.HSV</link>
+      <description>1 Thessalonicenzen 5:11 (HSV)</description>
+      <pubDate>Mon, 28 Dec 2026 13:02:16 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-28-1TH.5.11</guid>
+      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="87756" type="image/jpeg" />
+      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+    </item>
     <item>
       <title>IJzer scherpt men met ijzer, zo scherpt een man het gezicht van zijn naaste.</title>
       <link>https://www.bible.com/nl/bible/1990/PRO.27.17.HSV</link>
       <description>Spreuken 27:17 (HSV)</description>
-      <pubDate>Sun, 27 Dec 2026 11:08:21 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 13:02:16 +0000</pubDate>
       <guid isPermaLink="false">2026-12-27-PRO.27.17</guid>
-      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="83160" type="image/jpeg" />
-      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/69865/1280x1280.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/69865/1280x1280.jpg" medium="image" />
     </item>
     <item>
       <title>En alles wat u doet, doe dat van harte, als voor de Heere en niet voor mensen</title>
       <link>https://www.bible.com/nl/bible/1990/COL.3.23.HSV</link>
       <description>Kolossenzen 3:23 (HSV)</description>
-      <pubDate>Sat, 26 Dec 2026 11:08:21 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 13:02:16 +0000</pubDate>
       <guid isPermaLink="false">2026-12-26-COL.3.23</guid>
       <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/92019/1280x1280.jpg" length="0" type="image/jpeg" />
       <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/92019/1280x1280.jpg" medium="image" />
-    </item>
-    <item>
-      <title>en zij zal een Zoon baren, en u zult Hem de naam Jezus geven, want Hij zal Zijn volk zalig maken van hun zonden.</title>
-      <link>https://www.bible.com/nl/bible/1990/MAT.1.21.HSV</link>
-      <description>Mattheüs 1:21 (HSV)</description>
-      <pubDate>Fri, 25 Dec 2026 11:08:21 +0000</pubDate>
-      <guid isPermaLink="false">2026-12-25-MAT.1.21</guid>
-      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/85857/1280x1280.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/85857/1280x1280.jpg" medium="image" />
     </item>
   </channel>
 </rss>
