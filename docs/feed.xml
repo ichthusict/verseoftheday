@@ -2,37 +2,37 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>YouVersion Tekst van de Dag (HSV)</title>
-    <link>https://www.bible.com/nl/bible/1990/PHP.1.6.HSV</link>
+    <link>https://www.bible.com/nl/bible/1990/2CH.15.7.HSV</link>
     <description>Dagelijkse bijbeltekst in de Herziene Statenvertaling</description>
     <language>nl</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:29:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:51:04 +0000</lastBuildDate>
     <atom:link href="https://ichthusict.github.io/verseoftheday/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>U dan, wees sterk en verlies de moed niet, want er is loon overeenkomstig uw werk.</title>
+      <link>https://www.bible.com/nl/bible/1990/2CH.15.7.HSV</link>
+      <description>2 Kronieken 15:7 (HSV)</description>
+      <pubDate>Wed, 30 Dec 2026 11:51:04 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-30-2CH.15.7</guid>
+      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="86618" type="image/jpeg" />
+      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+    </item>
     <item>
       <title>Ik vertrouw erop dat Hij Die in u een goed werk begonnen is, dat voltooien zal tot op de dag van Jezus Christus.</title>
       <link>https://www.bible.com/nl/bible/1990/PHP.1.6.HSV</link>
       <description>Filippenzen 1:6 (HSV)</description>
-      <pubDate>Tue, 29 Dec 2026 12:29:15 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 11:51:04 +0000</pubDate>
       <guid isPermaLink="false">2026-12-29-PHP.1.6</guid>
-      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="85345" type="image/jpeg" />
-      <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/105670/1280x1280.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/105670/1280x1280.jpg" medium="image" />
     </item>
     <item>
       <title>Bemoedig elkaar daarom, en bouw de één de ander op, zoals u trouwens al doet.</title>
       <link>https://www.bible.com/nl/bible/1990/1TH.5.11.HSV</link>
       <description>1 Thessalonicenzen 5:11 (HSV)</description>
-      <pubDate>Mon, 28 Dec 2026 12:29:15 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 11:51:04 +0000</pubDate>
       <guid isPermaLink="false">2026-12-28-1TH.5.11</guid>
       <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/90667/1280x1280.jpg" length="0" type="image/jpeg" />
       <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/90667/1280x1280.jpg" medium="image" />
-    </item>
-    <item>
-      <title>IJzer scherpt men met ijzer, zo scherpt een man het gezicht van zijn naaste.</title>
-      <link>https://www.bible.com/nl/bible/1990/PRO.27.17.HSV</link>
-      <description>Spreuken 27:17 (HSV)</description>
-      <pubDate>Sun, 27 Dec 2026 12:29:15 +0000</pubDate>
-      <guid isPermaLink="false">2026-12-27-PRO.27.17</guid>
-      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/69865/1280x1280.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/69865/1280x1280.jpg" medium="image" />
     </item>
   </channel>
 </rss>
