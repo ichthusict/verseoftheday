@@ -2,37 +2,37 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>YouVersion Tekst van de Dag (HSV)</title>
-    <link>https://www.bible.com/nl/bible/1990/ISA.43.18-19.HSV</link>
+    <link>https://www.bible.com/nl/bible/1990/2CO.4.16.HSV</link>
     <description>Dagelijkse bijbeltekst in de Herziene Statenvertaling</description>
     <language>nl</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:46:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:27:25 +0000</lastBuildDate>
     <atom:link href="https://ichthusict.github.io/verseoftheday/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Denk niet aan de dingen van vroeger, let niet op de dingen van het verleden. Zie, Ik maak iets nieuws. Nu zal het ontkiemen. Zult u dat niet weten? Ja, Ik zal een weg aanleggen in de woestijn, rivieren in de wildernis.</title>
-      <link>https://www.bible.com/nl/bible/1990/ISA.43.18-19.HSV</link>
-      <description>Jesaja 43:18-19 (HSV)</description>
-      <pubDate>Fri, 01 Jan 2027 12:46:12 +0000</pubDate>
-      <guid isPermaLink="false">2027-01-01-ISA.43.18-19</guid>
-      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="111863" type="image/jpeg" />
+      <title>Daarom verliezen wij de moed niet; integendeel, ook al vergaat onze uiterlijke mens, toch wordt de innerlijke mens van dag tot dag vernieuwd.</title>
+      <link>https://www.bible.com/nl/bible/1990/2CO.4.16.HSV</link>
+      <description>2 Korinthe 4:16 (HSV)</description>
+      <pubDate>Sat, 02 Jan 2027 11:27:25 +0000</pubDate>
+      <guid isPermaLink="false">2027-01-02-2CO.4.16</guid>
+      <enclosure url="https://ichthusict.github.io/verseoftheday/image.jpg" length="100374" type="image/jpeg" />
       <media:content url="https://ichthusict.github.io/verseoftheday/image.jpg" medium="image" />
+    </item>
+    <item>
+      <title>En word niet aan deze wereld gelijkvormig, maar word veranderd door de vernieuwing van uw gezindheid om te kunnen onderscheiden wat de goede, welbehaaglijke en volmaakte wil van God is.</title>
+      <link>https://www.bible.com/nl/bible/1990/ROM.12.2.HSV</link>
+      <description>Romeinen 12:2 (HSV)</description>
+      <pubDate>Fri, 01 Jan 2027 11:27:25 +0000</pubDate>
+      <guid isPermaLink="false">2027-01-01-ROM.12.2</guid>
+      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/93831/1280x1280.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/93831/1280x1280.jpg" medium="image" />
     </item>
     <item>
       <title>Daarom, als iemand in Christus is, is hij een nieuwe schepping: het oude is voorbijgegaan, zie, alles is nieuw geworden.</title>
       <link>https://www.bible.com/nl/bible/1990/2CO.5.17.HSV</link>
       <description>2 Korinthe 5:17 (HSV)</description>
-      <pubDate>Thu, 31 Dec 2026 12:46:12 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 11:27:25 +0000</pubDate>
       <guid isPermaLink="false">2026-12-31-2CO.5.17</guid>
       <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/86524/1280x1280.jpg" length="0" type="image/jpeg" />
       <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/86524/1280x1280.jpg" medium="image" />
-    </item>
-    <item>
-      <title>U dan, wees sterk en verlies de moed niet, want er is loon overeenkomstig uw werk.</title>
-      <link>https://www.bible.com/nl/bible/1990/2CH.15.7.HSV</link>
-      <description>2 Kronieken 15:7 (HSV)</description>
-      <pubDate>Wed, 30 Dec 2026 12:46:12 +0000</pubDate>
-      <guid isPermaLink="false">2026-12-30-2CH.15.7</guid>
-      <enclosure url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/104274/1280x1280.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://imageproxy.youversionapi.com/1280x1280/https://s3.amazonaws.com/static-youversionapi-com/images/base/104274/1280x1280.jpg" medium="image" />
     </item>
   </channel>
 </rss>
